@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 270" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18">
+<style>
+.m{opacity:0;animation:in .5s ease-out forwards}
+.a{animation-delay:.3s}.b{animation-delay:1.8s}.c{animation-delay:3.3s}.d{animation-delay:4.8s}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.dot{animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.2}}
+@media (prefers-reduced-motion:reduce){.m{opacity:1;animation:none}.dot{animation:none}}
+</style>
+<rect width="820" height="270" rx="16" fill="#0d1117"/>
+<g class="m a"><rect x="24" y="22" width="430" height="44" rx="22" fill="#1f2937"/><text x="44" y="50" fill="#f0f6fc">👋 Hi! I'm Pragathi Raj, an MCA student.</text></g>
+<g class="m b"><rect x="24" y="80" width="470" height="44" rx="22" fill="#1f2937"/><text x="44" y="108" fill="#f0f6fc">🐍 I build things with Python and the MERN stack.</text></g>
+<g class="m c"><rect x="476" y="138" width="320" height="44" rx="22" fill="#00C9FF"/><text x="496" y="166" fill="#06222b">Cool. Can I ask you something?</text></g>
+<g class="m d"><rect x="24" y="200" width="420" height="44" rx="22" fill="#1f2937"/><text x="44" y="228" fill="#f0f6fc">Sure! Click a question below 👇</text></g>
+<circle class="dot" cx="780" cy="246" r="6" fill="#00C9FF"/>
+</svg>
